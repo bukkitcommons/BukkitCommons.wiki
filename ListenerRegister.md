@@ -25,5 +25,5 @@ getRegisterdListeners can get all registered listeners for plugin.
 
 ### Demo
 ```Java
-ListenerRegister.getRegisteredListeners(pluginMainclass);
+ArrayList<RegisteredListener> registeredListeners = ListenerRegister.getRegisteredListeners(pluginMainclass);
 ```
