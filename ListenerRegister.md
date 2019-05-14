@@ -1,11 +1,3 @@
-# BukkitCommons.java
-
-[WIP]
-
-***
-
-
-# ListenerRegister.java
 This class contains utils about Listener.
 
 ## registerListeners
