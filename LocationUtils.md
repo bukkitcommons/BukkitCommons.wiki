@@ -10,7 +10,7 @@ BlockFace faceing = LocationUtils.getYawFace(yaw);
 Check a Location in or not in a region made by 2 Location (square) include/exclude border.
 ```Java
 boolean inRegion = LocationUtils.inRegion3D_checkBorder(wantCheckLocation, location1, location2);
-#OR
+//OR
 boolean inRegion = LocationUtils.inRegion3D(wantCheckLocation, location1, location2);
 ```
 
@@ -20,7 +20,7 @@ Ignore the Y(height).
 
 ```Java
 boolean inRegion = LocationUtils.inRegion2D_checkBorder(wantCheckLocation, location1, location2);
-#OR
+//OR
 boolean inRegion = LocationUtils.inRegion2D(wantCheckLocation, location1, location2);
 ```
 
