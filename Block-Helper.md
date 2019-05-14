@@ -1,4 +1,4 @@
-# BlockUtils.java
+# Blocks.java
 This class contains some useful for Blocks
 
 ## getSecondHalfChest
