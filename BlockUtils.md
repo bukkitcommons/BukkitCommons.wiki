@@ -9,12 +9,6 @@ getSecondHalfChest can get another side of a DoubleChest, if it not a chest or n
 BlockUtils.getSecondHalfChest(aChestBlock)
 ```
 
-### Return
-```Java
-Block anotherSideOfChest
-```
-*If not found another side of Chest, it will return a null.*
-
 ## getAttached
 getAttached can get a block attached block.(e.g Sign attached Block, Hopper attached Chest)  
 If no attached block founded, it will return null.
@@ -22,9 +16,3 @@ If no attached block founded, it will return null.
 ```Java
 BlockUtils.getAttached(wantCheckBlock)
 ```
-
-### Return
-```Java
-Block attachedBlock
-```
-*If no attached block founded, it will return null.*
