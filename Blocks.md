@@ -1,4 +1,3 @@
-# Blocks.java
 This class contains some useful for Blocks
 
 ## getSecondHalfChest
@@ -14,5 +13,5 @@ getAttached can get a block attached block.(e.g Sign attached Block, Hopper atta
 If no attached block founded, it will return null.
 ### Demo
 ```Java
-Block attachedBlock = BlockUtils.getAttached(wantCheckBlock);
+Block attachedBlock = Blocks.getAttached(wantCheckBlock);
 ```
