@@ -1,21 +1,21 @@
-This class contains some utils can add colors to your text.
+This class contains some utils can add colours to your text.
 
 ## colorfulRandom
-Can add random colors to your text.
+Can add random colours to your text.
 
 ### Demo
 ```Java
-String coloredText = ColorfulChat.colorfulRandom(text,'a','b','1','2','m');
+String coloredText = ColourfulChat.colorfulRandom(text,'a','b','1','2','m');
 // Or use all bukkit supports colors
-String coloredText = ColorfulChat.colorfulRandom(text);
+String coloredText = ColourfulChat.colorfulRandom(text);
 ```
 
 ## colorfulNonRandom
-Can add colors in order.
+Can add colours in order.
 
 ### Demo
 ```Java
-String coloredText = ColorfulChat.colorfulNonRandom(text,'a','b','1','2','m');
+String coloredText = ColourfulChat.colorfulNonRandom(text,'a','b','1','2','m');
 // Or use all bukkit supports colors
-String coloredText = ColorfulChat.colorfulNonRandom(text);
+String coloredText = ColourfulChat.colorfulNonRandom(text);
 ```
