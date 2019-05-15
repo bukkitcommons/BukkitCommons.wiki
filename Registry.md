@@ -1,4 +1,4 @@
-This class contains utils about Listener.
+The Registry is intended to simply registry.
 
 ## registerListeners
 registerListeners can fast register many listeners in one line.  
@@ -6,7 +6,7 @@ registerListeners can fast register many listeners in one line.
 
 ### Demo
 ```Java
-ListenerRegister.registerListeners(pluginMainclass, new ListenerA(), new ListenerB(), new ListenerC);
+Registry.registerListeners(pluginMainclass, new ListenerA(), new ListenerB(), new ListenerC);
 ```
 
 
@@ -16,7 +16,7 @@ unregisterLiseners can fast unregister many listeners in one line.
 
 ### Demo
 ```Java
-ListenerRegister.unregisterListeners(pluginMainclass, listenerA, listenerB, listenerC);
+Registry.unregisterListeners(pluginMainclass, listenerA, listenerB, listenerC);
 ```
 
 
@@ -25,5 +25,5 @@ getRegisterdListeners can get all registered listeners for plugin.
 
 ### Demo
 ```Java
-ArrayList<RegisteredListener> registeredListeners = ListenerRegister.getRegisteredListeners(pluginMainclass);
+ArrayList<RegisteredListener> registeredListeners = Registry.getRegisteredListeners(pluginMainclass);
 ```
