@@ -1,7 +1,13 @@
-This class allow you get server current fps super easy.
+The common ticker allows you to access ticking stuff in a super easy way.
 
-## getTPS
-Get server tps in 1 mintue. (Source from NMS).
+## The tick counter
+You are able to get the current tick of the server. Note that the tick is scheduled by **Bukkit Commons™** instead of the NMS one.
 ```Java
-double currentTPS = ServerTPS.getTPS();
+CommonTicker.getInstance().currentTick();
+```
+
+## The server TPS
+You are able to get the server TPS in one minute. Note the TPS are pulled from the NMS, it's also why this method is static.
+```Java
+CommonTicker.getTPS();
 ```
