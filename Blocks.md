@@ -6,7 +6,7 @@ getSecondHalfChest can get another side of a DoubleChest, if it not a chest or n
 
 ### Demo
 ```Java
-Block anotherOneChest = BlockUtils.getSecondHalfChest(aChestBlock);
+Block anotherOneChest = Blocks.getSecondHalfChest(aChestBlock);
 ```
 
 ## getAttached
