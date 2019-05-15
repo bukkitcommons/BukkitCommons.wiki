@@ -1,4 +1,4 @@
-<img src="./resources/bukkit_flat.png" alt="Bukkit Logo">
+<img src="https://github.com/bukkitcommons/BukkitCommons/raw/master/resources/bukkit_flat.png" alt="Bukkit Logo">
 
 # Bukkit Commons™
 
