@@ -1,9 +1,9 @@
-A class simple sort numbers.
+The Sorter is a collection of various sorters.
 
 ## Sotr numbers
 Create a NumberSort and sort all args.
 ```Java
-NumberSort sort = new NumberSort(num1,num2,num3,num4,num5);
+IntSorter sort = new IntSorter(num1,num2,num3,num4,num5);
 ```
 
 ## getBig
