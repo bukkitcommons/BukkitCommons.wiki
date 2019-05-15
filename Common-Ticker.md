@@ -1,6 +1,6 @@
 The common ticker allows you to access ticking stuff in a super easy way.
 
-## The tick counter
+## The ticking counter
 You are able to get the current tick of the server. Note that the tick is scheduled by **Bukkit Commons™** instead of the NMS one.
 ```Java
 CommonTicker.getInstance().currentTick();
